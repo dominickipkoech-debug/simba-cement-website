@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simba Cement — Building Materials</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #1f2937;
+    }
+
+    /* Hero section with background picture */
+    .hero {
+      position: relative;
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #ffffff;
+      padding: 3rem 1.5rem;
+      background-image: url("https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRaS_w6gt8Bb9hTDVVgk47_dbK_AjlOYNata2MCldMf0d5OYG1a6AfIe5LMKy_9g83rSk_h71eeBedz9EM");
+      background-size: cover;
+      background-position: center;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+    }
+    .hero h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2.25rem;
+    }
+    .hero p {
+      margin: 0 0 1.25rem;
+      font-size: 1.05rem;
+    }
+
+    a.btn {
+      display: inline-block;
+      padding: 0.75rem 1.35rem;
+      background: #b91c1c;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    a.btn:hover {
+      background: #991b1b;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      margin-top: 0;
+      color: #111827;
+    }
+
+    /* Product gallery grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body {
+      padding: 1.1rem;
+      flex: 1;
+    }
+    .card-body h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1.1rem;
+    }
+    .card-body p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #4b5563;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Simba Cement</h1>
+      <p>National Cement Company Limited — Cement &amp; Paving Solutions</p>
+      <a class="btn" href="https://nccke.com/" target="_blank" rel="noopener noreferrer">
+        Visit National Cement (nccke.com)
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Products &amp; Applications</h2>
+    <div class="grid">
+      <article class="card">
+        <img
+          src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcST1q21iPNVlQndKyLY_zi5x4gQ90d-rGA2sGOCzLTnLjXJoa5fRZWMMTC3DJuPpsM33ZeXRnECILWjfUA"
+          alt="Stacked cement bags at a construction site"
+        />
+        <div class="card-body">
+          <h3>Simba Cement 32.5R</h3>
+          <p>General-purpose cement suited for masonry, plastering, and everyday construction.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRaS_w6gt8Bb9hTDVVgk47_dbK_AjlOYNata2MCldMf0d5OYG1a6AfIe5LMKy_9g83rSk_h71eeBedz9EM"
+          alt="Industrial cement manufacturing plant and storage silos"
+        />
+        <div class="card-body">
+          <h3>Simba Cement 42.5N</h3>
+          <p>Higher-strength cement designed for structural and heavy-duty concrete work.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQpxV5FndIOjp7s6on-WDhS43-iiuifTpZmze2_aRWpRDuJWvFi00P3WgCt3g6Exi7c_IMltHtqcig79wk"
+          alt="Concrete paving blocks laid on sand during walkway construction"
+        />
+        <div class="card-body">
+          <h3>Paving Blocks</h3>
+          <p>Durable concrete paving blocks in varied styles and finishes for walkways and driveways.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    Reference portal for Simba Cement by National Cement Company Limited.
+  </footer>
+</body>
+</html>
